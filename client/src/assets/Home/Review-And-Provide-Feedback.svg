@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <!-- Review & Feedback Illustration -->
+  <g id="review-illustration">
+    <!-- Background panel -->
+    <rect x="100" y="50" width="600" height="350" rx="10" fill="#f8f9fa" stroke="#e9ecef" stroke-width="2"/>
+    
+    <!-- Header -->
+    <rect x="100" y="50" width="600" height="50" rx="10" fill="#6c5ce7" stroke="#6c5ce7" stroke-width="2"/>
+    <text x="130" y="82" font-family="Arial" font-size="18" fill="white">Review and Provide Feedback</text>
+    
+    <!-- Video player -->
+    <rect x="150" y="120" width="500" height="180" rx="5" fill="#343a40"/>
+    
+    <!-- Play button -->
+    <circle cx="400" cy="210" r="30" fill="white" opacity="0.2"/>
+    <path d="M390 195 L420 210 L390 225 Z" fill="white"/>
+    
+    <!-- Timeline -->
+    <rect x="150" y="320" width="500" height="10" rx="5" fill="#ced4da"/>
+    <rect x="150" y="320" width="200" height="10" rx="5" fill="#6c5ce7"/>
+    <circle cx="350" cy="325" r="8" fill="white" stroke="#6c5ce7" stroke-width="2"/>
+    
+    <!-- Comment bubble -->
+    <rect x="325" y="150" width="150" height="40" rx="5" fill="white"/>
+    <path d="M340 190 L350 170 L360 190" fill="white"/>
+    <text x="400" y="175" font-family="Arial" font-size="12" fill="#343a40" text-anchor="middle">Add a transition here</text>
+    
+    <!-- Controls -->
+    <rect x="150" y="350" width="500" height="30" rx="5" fill="white" stroke="#ced4da" stroke-width="1"/>
+    <text x="200" y="370" font-family="Arial" font-size="14" fill="#6c757d">Add comment...</text>
+    
+    <!-- Comment icon -->
+    <circle cx="175" cy="365" r="10" fill="#6c5ce7" opacity="0.1"/>
+    <path d="M170 365 L180 365 M170 360 L180 360 M170 370 L175 370" stroke="#6c5ce7" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+    
+    <!-- Controls icons -->
+    <circle cx="620" cy="365" r="10" fill="#6c5ce7"/>
+    <text x="620" y="370" font-family="Arial" font-size="16" fill="white" text-anchor="middle">✓</text>
+    
+    <circle cx="590" cy="365" r="10" fill="#ff7675"/>
+    <text x="590" y="370" font-family="Arial" font-size="16" fill="white" text-anchor="middle">✕</text>
+  </g>
+</svg>

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <!-- Connect With Editors Illustration -->
+  <g id="connect-illustration">
+    <!-- Background panel -->
+    <rect x="100" y="50" width="600" height="350" rx="10" fill="#f8f9fa" stroke="#e9ecef" stroke-width="2"/>
+    
+    <!-- Header -->
+    <rect x="100" y="50" width="600" height="50" rx="10" fill="#6c5ce7" stroke="#6c5ce7" stroke-width="2"/>
+    <text x="130" y="82" font-family="Arial" font-size="18" fill="white">Connect With Editors</text>
+    
+    <!-- Editor profiles -->
+    <!-- Editor 1 -->
+    <rect x="150" y="120" width="240" height="120" rx="5" fill="white" stroke="#e9ecef" stroke-width="2"/>
+    <circle cx="190" cy="160" r="30" fill="#6c5ce7" opacity="0.7"/>
+    <text x="190" y="165" font-family="Arial" font-size="16" fill="white" text-anchor="middle">JM</text>
+    <text x="280" y="145" font-family="Arial" font-size="16" font-weight="bold" fill="#343a40">Jordan Miller</text>
+    <text x="280" y="165" font-family="Arial" font-size="14" fill="#6c757d">Travel  Lifestyle Editor</text>
+    <!-- Stars -->
+    <path d="M240 185 L245 180 L250 185 L248 178 L254 175 L247 175 L245 168 L243 175 L236 175 L242 178 Z" fill="#ffc107"/>
+    <path d="M255 185 L260 180 L265 185 L263 178 L269 175 L262 175 L260 168 L258 175 L251 175 L257 178 Z" fill="#ffc107"/>
+    <path d="M270 185 L275 180 L280 185 L278 178 L284 175 L277 175 L275 168 L273 175 L266 175 L272 178 Z" fill="#ffc107"/>
+    <path d="M285 185 L290 180 L295 185 L293 178 L299 175 L292 175 L290 168 L288 175 L281 175 L287 178 Z" fill="#ffc107"/>
+    <path d="M300 185 L305 180 L310 185 L308 178 L314 175 L307 175 L305 168 L303 175 L296 175 L302 178 Z" fill="#dee2e6"/>
+    <rect x="240" y="195" width="120" height="30" rx="5" fill="#6c5ce7"/>
+    <text x="300" y="215" font-family="Arial" font-size="14" fill="white" text-anchor="middle">Connect</text>
+    
+    <!-- Editor 2 -->
+    <rect x="410" y="120" width="240" height="120" rx="5" fill="white" stroke="#e9ecef" stroke-width="2"/>
+    <circle cx="450" cy="160" r="30" fill="#74b9ff" opacity="0.7"/>
+    <text x="450" y="165" font-family="Arial" font-size="16" fill="white" text-anchor="middle">AL</text>
+    <text x="540" y="145" font-family="Arial" font-size="16" font-weight="bold" fill="#343a40">Alex Lee</text>
+    <text x="540" y="165" font-family="Arial" font-size="14" fill="#6c757d">Tech  Gaming Editor</text>
+    <!-- Stars -->
+    <path d="M500 185 L505 180 L510 185 L508 178 L514 175 L507 175 L505 168 L503 175 L496 175 L502 178 Z" fill="#ffc107"/>
+    <path d="M515 185 L520 180 L525 185 L523 178 L529 175 L522 175 L520 168 L518 175 L511 175 L517 178 Z" fill="#ffc107"/>
+    <path d="M530 185 L535 180 L540 185 L538 178 L544 175 L537 175 L535 168 L533 175 L526 175 L532 178 Z" fill="#ffc107"/>
+    <path d="M545 185 L550 180 L555 185 L553 178 L559 175 L552 175 L550 168 L548 175 L541 175 L547 178 Z" fill="#ffc107"/>
+    <path d="M560 185 L565 180 L570 185 L568 178 L574 175 L567 175 L565 168 L563 175 L556 175 L562 178 Z" fill="#ffc107"/>
+    <rect x="500" y="195" width="120" height="30" rx="5" fill="#6c5ce7"/>
+    <text x="560" y="215" font-family="Arial" font-size="14" fill="white" text-anchor="middle">Connect</text>
+    
+    <!-- Editor 3 -->
+    <rect x="150" y="260" width="240" height="120" rx="5" fill="white" stroke="#e9ecef" stroke-width="2"/>
+    <circle cx="190" cy="300" r="30" fill="#ff7675" opacity="0.7"/>
+    <text x="190" y="305" font-family="Arial" font-size="16" fill="white" text-anchor="middle">ST</text>
+    <text x="280" y="285" font-family="Arial" font-size="16" font-weight="bold" fill="#343a40">Sarah Thomas</text>
+    <text x="280" y="305" font-family="Arial" font-size="14" fill="#6c757d">Beauty  Fashion Editor</text>
+    <!-- Stars -->
+    <path d="M240 325 L245 320 L250 325 L248 318 L254 315 L247 315 L245 308 L243 315 L236 315 L242 318 Z" fill="#ffc107"/>
+    <path d="M255 325 L260 320 L265 325 L263 318 L269 315 L262 315 L260 308 L258 315 L251 315 L257 318 Z" fill="#ffc107"/>
+    <path d="M270 325 L275 320 L280 325 L278 318 L284 315 L277 315 L275 308 L273 315 L266 315 L272 318 Z" fill="#ffc107"/>
+    <path d="M285 325 L290 320 L295 325 L293 318 L299 315 L292 315 L290 308 L288 315 L281 315 L287 318 Z" fill="#ffc107"/>
+    <path d="M300 325 L305 320 L310 325 L308 318 L314 315 L307 315 L305 308 L303 315 L296 315 L302 318 Z" fill="#ffc107"/>
+    <rect x="240" y="335" width="120" height="30" rx="5" fill="#6c5ce7"/>
+    <text x="300" y="355" font-family="Arial" font-size="14" fill="white" text-anchor="middle">Connect</text>
+    
+    <!-- Editor 4 -->
+    <rect x="410" y="260" width="240" height="120" rx="5" fill="white" stroke="#e9ecef" stroke-width="2"/>
+    <circle cx="450" cy="300" r="30" fill="#55efc4" opacity="0.7"/>
+    <text x="450" y="305" font-family="Arial" font-size="16" fill="white" text-anchor="middle">MJ</text>
+    <text x="540" y="285" font-family="Arial" font-size="16" font-weight="bold" fill="#343a40">Michael Johnson</text>
+    <text x="540" y="305" font-family="Arial" font-size="14" fill="#6c757d">Documentary Editor</text>
+    <!-- Stars -->
+    <path d="M500 325 L505 320 L510 325 L508 318 L514 315 L507 315 L505 308 L503 315 L496 315 L502 318 Z" fill="#ffc107"/>
+    <path d="M515 325 L520 320 L525 325 L523 318 L529 315 L522 315 L520 308 L518 315 L511 315 L517 318 Z" fill="#ffc107"/>
+    <path d="M530 325 L535 320 L540 325 L538 318 L544 315 L537 315 L535 308 L533 315 L526 315 L532 318 Z" fill="#ffc107"/>
+    <path d="M545 325 L550 320 L555 325 L553 318 L559 315 L552 315 L550 308 L548 315 L541 315 L547 318 Z" fill="#ffc107"/>
+    <path d="M560 325 L565 320 L570 325 L568 318 L574 315 L567 315 L565 308 L563 315 L556 315 L562 318 Z" fill="#dee2e6"/>
+    <rect x="500" y="335" width="120" height="30" rx="5" fill="#6c5ce7"/>
+    <text x="560" y="355" font-family="Arial" font-size="14" fill="white" text-anchor="middle">Connect</text>
+  </g>
+</svg>

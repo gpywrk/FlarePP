@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <!-- Publish to YouTube Illustration -->
+  <g id="publish-illustration">
+    <!-- Background panel -->
+    <rect x="100" y="50" width="600" height="350" rx="10" fill="#f8f9fa" stroke="#e9ecef" stroke-width="2"/>
+    
+    <!-- Header -->
+    <rect x="100" y="50" width="600" height="50" rx="10" fill="#6c5ce7" stroke="#6c5ce7" stroke-width="2"/>
+    <text x="130" y="82" font-family="Arial" font-size="18" fill="white">Publish to YouTube</text>
+    
+    <!-- YouTube form area -->
+    <rect x="150" y="120" width="500" height="250" rx="5" fill="white" stroke="#ced4da" stroke-width="2"/>
+    
+    <!-- YouTube logo -->
+    <rect x="170" y="140" width="40" height="28" rx="5" fill="#ff0000"/>
+    <path d="M184 147 L184 161 L196 154 Z" fill="white"/>
+    <text x="220" y="160" font-family="Arial" font-size="16" font-weight="bold" fill="#212529">YouTube</text>
+    
+    <!-- Form fields -->
+    <text x="170" y="195" font-family="Arial" font-size="14" fill="#495057">Title</text>
+    <rect x="170" y="205" width="460" height="35" rx="5" fill="white" stroke="#ced4da" stroke-width="1"/>
+    <text x="180" y="227" font-family="Arial" font-size="14" fill="#6c757d">Summer Vlog #12: Amazing Beach Trip</text>
+    
+    <text x="170" y="265" font-family="Arial" font-size="14" fill="#495057">Description</text>
+    <rect x="170" y="275" width="460" height="55" rx="5" fill="white" stroke="#ced4da" stroke-width="1"/>
+    <text x="180" y="297" font-family="Arial" font-size="14" fill="#6c757d">In this vlog, we explore the beautiful beaches of...</text>
+    
+    <!-- Thumbnail selection -->
+    <div class="flex gap-4 mt-4">
+      <rect x="170" y="345" width="150" height="85" rx="5" fill="#74b9ff" opacity="0.6" stroke="#6c5ce7" stroke-width="2"/>
+      <rect x="340" y="345" width="150" height="85" rx="5" fill="#fab1a0" opacity="0.6"/>
+      <rect x="510" y="345" width="120" height="85" rx="5" fill="#55efc4" opacity="0.6"/>
+      
+      <text x="245" y="390" font-family="Arial" font-size="12" fill="#495057" text-anchor="middle">Selected</text>
+    </div>
+    
+    <!-- Publish button -->
+    <rect x="370" y="450" width="220" height="50" rx="5" fill="#6c5ce7" transform="translate(0, -100)"/>
+    <text x="480" y="380" font-family="Arial" font-size="16" fill="white" text-anchor="middle">Publish to YouTube</text>
+    
+    <!-- Settings icons -->
+    <circle cx="590" cy="485" r="15" fill="#e9ecef" transform="translate(0, -100)"/>
+    <path d="M590 470 L590 480 M585 475 L595 475" stroke="#6c757d" stroke-width="2" fill="none" stroke-linecap="round" transform="translate(0, -100)"/>
+    
+    <circle cx="550" cy="485" r="15" fill="#e9ecef" transform="translate(0, -100)"/>
+    <path d="M550 470 L550 480 M545 476 L555 476 M545 474 L555 474" stroke="#6c757d" stroke-width="2" fill="none" stroke-linecap="round" transform="translate(0, -100)"/>
+  </g>
+</svg>
